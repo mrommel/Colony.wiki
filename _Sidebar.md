@@ -9,6 +9,6 @@
 * [Civics](Civics)
 
 ## Map
-Base Terrains
-Features
-Improvements
+* Base Terrains
+* Features
+* Improvements
