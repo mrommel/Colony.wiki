@@ -1,4 +1,5 @@
-Welcome to the Colony wiki!
+[[images/smart_colony.png]]
+Smart Colony is a game based on Civ 5. It's written in Swift as an iOS App.
 
 # GamePlay
 
