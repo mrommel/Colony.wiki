@@ -49,3 +49,11 @@ Your cities (and some other factors) provide you with science points. This is ad
 Your cities (and some other factors) provide you with culture points. This is added up to research a selected civic (social technology). Once a civic is discovered, further options (buildings, units, wonders, etc) are unlocked.
 
 [Full list of civics](Civics)
+
+# Map
+
+The map is based on hexagonal tiles. Each tile has a base terrain and can have additional features such as rivers, hills or forest.
+
+[Full list of base terrains](Terrains)
+[Full list of features](Features)
+[Full list of improvements](Improvements)
