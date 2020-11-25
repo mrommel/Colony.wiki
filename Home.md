@@ -8,17 +8,23 @@ Smart Colony is a game based on Civ 5. It's written in Swift as an iOS App.
 
 ## Turns
 
-The game is organized in turns. The player start at 4000BC and each turn represents a couple of years. In each turn the player can move around his/her units and manage his/her cities as well as general economy, science, culture and diplomacy. 
+The game is organized in turns. The player starts at 4000BC and each turn represents a couple of years. In each turn the player can move around his/her units and manage his/her cities as well as general economy, science, culture and diplomacy. 
+
+## Goal
+
+The goal is to win in one of multiple victory types. The player can try to win by conquering all his opponents but also to gather the most science (techs) or culture (civics).
+
+[Detailed description of the victory conditions](victoryconditions)
 
 ## AI
 
-The game has also a couple of opponents that are controlled by the AI. The AI is a rule-based simple AI that is based on the CIV5 AI.
+The game has also a couple of opponents that are controlled by the AI. The AI is a simple rule-based AI that is based on the CIV5 AI.
 
 [Detailed description of the AI](AI)
 
 ## Leaders
 
-The player at the start of the game selects a historic leader. The leaders are of the unique civilization and come with unique abilities.
+At the start of the game the player selects a historic leader. The leaders are of unique civilizations and come with unique abilities.
 
 [Full list of leaders](Leaders)
 
