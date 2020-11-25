@@ -1,4 +1,7 @@
 [[images/smart_colony.png]]
+
+***
+
 Smart Colony is a game based on Civ 5. It's written in Swift as an iOS App.
 
 # GamePlay
@@ -44,6 +47,8 @@ Taxes, units costs, trade routes, buildings provide benefits
 Your cities (and some other factors) provide you with science points. This is added up to research a selected technology. Once a technology is discovered, further options (buildings, units, wonders, etc) are unlocked.
 
 [Full list of technologies](Technologies)
+
+***
 
 ## Culture
 
