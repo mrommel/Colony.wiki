@@ -67,5 +67,7 @@ Your cities (and some other factors) provide you with culture points. This is ad
 The map is based on hexagonal tiles. Each tile has a base terrain and can have additional features such as rivers, hills or forest.
 
 [Full list of base terrains](Terrains)
+
 [Full list of features](Features)
+
 [Full list of improvements](Improvements)
